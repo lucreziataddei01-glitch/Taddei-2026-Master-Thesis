@@ -1,0 +1,15 @@
+TABLE 7 — Deal Size (reference = Mid €55–247m)
+============================================================
+Size Category                   Coeff       SE   Sig
+------------------------------------------------------------
+  Small (<€55m)                -0.802 (1.731) n.s.
+  Large (€247m–€1bn)           +2.937 (1.993) n.s.
+  MegaCap (>€1bn)              -6.291 (2.277)   **
+  Mid (€55–247m)                    —        —  ref
+------------------------------------------------------------
+  Entry Year + Sector FE          Yes
+  N                               863
+  R²                            0.568
+============================================================
+** p<0.01.  HC3 robust SE. Ref: Mid (N=265).
+MegaCap exits ~6.3m FASTER than Mid. Small and Large indistinguishable from Mid.

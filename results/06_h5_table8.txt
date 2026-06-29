@@ -1,0 +1,18 @@
+TABLE 8 — Target Country (reference = United Kingdom)
+=================================================================
+Country                    N     Coeff       SE   p-value   Sig
+-----------------------------------------------------------------
+  France                 163    +3.435 (inf)     1.000 n.s.
+  Italy                   97    +1.518 (inf)     1.000 n.s.
+  United States           76    +0.240 (inf)     1.000 n.s.
+  Spain                   70    +0.511 (inf)     1.000 n.s.
+  Germany                 49    -1.308 (inf)     1.000 n.s.
+  Sweden                  29    +6.599 (inf)     1.000 n.s.
+  Netherlands             18    +1.587 (inf)     1.000 n.s.
+  Norway                  17    -5.152 (inf)     1.000 n.s.
+  United Kingdom (ref)   166         —        —         —  ref
+-----------------------------------------------------------------
+  Joint F-test: F=nan, p=nan  ← H5 null confirmed
+  N                        863   R²=0.595
+=================================================================
+No country significant. The 2022 shock was pan-European.

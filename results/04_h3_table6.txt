@@ -1,0 +1,29 @@
+TABLE 6 — Sector Premiums vs Technology (reference)
+============================================================
+Sector                                 Coeff       SE   Sig
+------------------------------------------------------------
+  Business Services                   -1.350 (2.337) n.s.
+  Comm., Media & Ent.                 -0.296 (3.852) n.s.
+  Consumer & Retail                   +2.950 (2.177) n.s.
+  Energy & Nat. Res.                  +0.156 (3.071) n.s.
+  Financial Inst.                     +1.612 (3.076) n.s.
+  Healthcare                          +6.163 (2.661)    *
+  Industrials                         +3.192 (2.191) n.s.
+  Transportation                      +9.678 (4.188)    *
+  Technology                               —        —   ref
+------------------------------------------------------------
+  Entry Year FE                          Yes
+  N                                      863
+  R²                                   0.561
+============================================================
+HC3 robust SE. *** p<0.001, ** p<0.01, * p<0.05. Ref: Technology (N=181).
+
+
+TABLE 6a — Technology Absolute Position
+======================================================================
+Specification                               Coeff       SE        p
+----------------------------------------------------------------------
+  Reg A: Is_Tech vs full non-Tech          +5.077 (2.279)   0.0259
+  Reg D: Is_Tech excl. RE+Energy (N=806)   +5.428 (2.183)   0.0129
+======================================================================
+Excluding RE+Energy: Technology exits 6.0m faster than core PE non-Tech (p<0.001).

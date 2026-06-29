@@ -1,0 +1,18 @@
+TABLE 5 — Regression: Post-2022 and Vintage Year
+======================================================================
+Variable                                    Reg 3    Reg 4 (interaction)
+----------------------------------------------------------------------
+  Post-2022                      +41.094***  (2.269)     +46.119***  (2.803)
+  Vintage Peak (2019–2022)       -40.989***  (2.102)     -28.063***  (1.849)
+  Post-2022 × Vintage Peak                      —     -21.691***  (3.529)
+----------------------------------------------------------------------
+  Sector FE                                   Yes                     Yes
+  N                                           863                     863
+  R²                                        0.377                   0.392
+======================================================================
+*** p<0.001.  HC3 robust SE in parentheses. Year FE excluded (collinear with Vintage Peak).
+
+SUB-SAMPLE: Post-2022 exits only (N=243)
+  Peak vintage   (N=114): mean HP = 50.48m
+  Non-peak       (N=129): mean HP = 100.49m
+  Δ = +50.01m  ← 'Trapped at the Top' dynamic
